@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
 
       # The dev shell (rustc, cargo-nice-plug, the platform libraries) comes from flake.lock;
       # cache the store so that later runs skip building cargo-nice-plug.
